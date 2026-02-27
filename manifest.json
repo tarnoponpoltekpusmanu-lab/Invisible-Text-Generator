@@ -1,0 +1,21 @@
+{
+    "id": "send-secret-whatsapp-message",
+    "ver": "1.0.1",
+    "name": "Send Secret Whatsapp Message",
+    "version": "2.0.0",
+    "description": "Hide sensitive messages inside chat whitespaces. 100% Invisible Text to keep your chat privacy secure.",
+    "author": "Flowork Cyber Division",
+    "tier": "free",
+    "type": "apps",
+    "entry_point": "logic.js",
+    "icon_file": "icon.svg",
+    "slug": "send-secret-whatsapp-message",
+    "capabilities": [
+        "clipboard_access"
+    ],
+    "tags": [
+        "security",
+        "encryption",
+        "privacy"
+    ]
+}
